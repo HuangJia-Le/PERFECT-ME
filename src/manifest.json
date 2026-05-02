@@ -1,0 +1,12 @@
+{
+  "name": "ME",
+  "appid": "__UNI__ME_RECIPES_MVP__",
+  "description": "ME 菜谱 MVP",
+  "versionName": "0.0.1",
+  "versionCode": "1",
+  "transformPx": false,
+  "h5": {
+    "title": "ME"
+  }
+}
+

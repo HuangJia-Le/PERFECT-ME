@@ -1,0 +1,32 @@
+{
+  "name": "me-recipes-mvp",
+  "private": true,
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev:h5": "uni -p h5",
+    "build:h5": "uni build -p h5",
+    "dev:app": "uni -p app",
+    "build:app": "uni build -p app",
+    "check": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "3.0.0-4030620241128001",
+    "@dcloudio/uni-app-plus": "3.0.0-4030620241128001",
+    "@dcloudio/uni-components": "3.0.0-4030620241128001",
+    "@dcloudio/uni-h5": "3.0.0-4030620241128001",
+    "@dcloudio/uni-i18n": "3.0.0-4030620241128001",
+    "@dcloudio/uni-shared": "3.0.0-4030620241128001",
+    "firebase": "^10.14.1",
+    "pinia": "^2.1.7",
+    "vue": "^3.4.38"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-cli-shared": "3.0.0-4030620241128001",
+    "@dcloudio/types": "^3.4.15",
+    "@dcloudio/vite-plugin-uni": "3.0.0-4030620241128001",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.8",
+    "vue-tsc": "^2.2.12"
+  }
+}
